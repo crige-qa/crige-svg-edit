@@ -154,3 +154,9 @@ SVGEdit versions are deployed to:
 ---
 
 [⇈ Back to Top](#svgedit)
+
+## Setup on Crige
+
+This repository is a copy of https://github.com/SVG-Edit/svgedit (SVG-Edit), packaged so it can be added from the Crige marketplace. Install the packages with `npm ci`, then build with `npm run build`. The built editor is written to `dist/editor`, which is the folder that is served.
+
+Licence: MIT. See the LICENSE file.
