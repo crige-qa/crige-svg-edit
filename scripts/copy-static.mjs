@@ -9,6 +9,7 @@ await mkdir(outDir, { recursive: true })
 
 const targets = [
   ['src/editor/index.html', 'index.html'],
+  ['src/editor/.assetsignore', '.assetsignore'],
   ['src/editor/xdomain-index.html', 'xdomain-index.html'],
   ['src/editor/iife-index.html', 'iife-index.html'],
   ['src/editor/browser-not-supported.html', 'browser-not-supported.html'],
